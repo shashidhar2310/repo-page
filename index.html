@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A high-performance, semantic, and responsive 2025 web architecture.">
+    <title>ElevateLabs | Professional Web Architecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="/" aria-label="ElevateLabs Homepage">
+                    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                        <rect width="40" height="40" rx="8" fill="#2563eb"/>
+                        <path d="M12 20L20 12L28 20L20 28L12 20Z" fill="white"/>
+                    </svg>
+                    <span>ElevateLabs</span>
+                </a>
+            </div>
+
+            <nav class="main-nav" aria-label="Primary Site Navigation">
+                <button class="menu-toggle" aria-expanded="false" aria-controls="primary-menu">
+                    <span class="sr-only">Toggle Menu</span>
+                    <div class="hamburger"></div>
+                </button>
+                <ul id="primary-menu" class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact" class="nav-cta">Work With Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero">
+            <div class="container hero-wrapper">
+                <div class="hero-text">
+                    <h1 class="hero-heading">Next-Gen Interfaces for <span class="accent">Global Brands</span></h1>
+                    <p class="hero-paragraph">
+                        We architect semantic, high-conversion web systems using the latest in CSS Grid and Flexbox orchestration. Build for 2026, not 2016.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Start a Project</a>
+                        <a href="#demo" class="btn btn-secondary">Watch Demo</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-blob"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-wrapper">
+            <div class="footer-brand">
+                <h3>ElevateLabs</h3>
+                <p>Architecting a more semantic and accessible web.</p>
+            </div>
+            <nav class="footer-social" aria-label="Social Media Links">
+                <ul class="social-list">
+                    <li>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="ElevateLabs on LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="ElevateLabs on X">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.045 4.126H5.078z"/></svg>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ElevateLabs. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.nav-links');
+        
+        toggle.addEventListener('click', () => {
+            const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded',!isExpanded);
+            nav.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
